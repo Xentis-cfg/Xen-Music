@@ -4,6 +4,16 @@ A link-driven, ad-free, local music player. Paste a Spotify or YouTube link; Xen
 
 > Built for Windows only (Windows 10/11, x64).
 
+## Download
+
+Grab the ready-to-install build from the [latest release](https://github.com/Xentis-cfg/Xen-Music/releases/latest):
+
+1. Download `Setup.zip`.
+2. Extract it.
+3. Run `Xen Music-0.1.0-setup.exe`.
+
+The installer is not code-signed, so Windows SmartScreen may show an "Unknown publisher" warning. Continue with "More info → Run anyway".
+
 ## Features
 
 - **Spotify support:** Track, album and playlist links. No account or API key required.
