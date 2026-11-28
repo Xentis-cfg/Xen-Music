@@ -14,6 +14,8 @@ Grab the ready-to-install build from the [latest release](https://github.com/Xen
 
 The installer is not code-signed, so Windows SmartScreen may show an "Unknown publisher" warning. Continue with "More info → Run anyway".
 
+If the release asset is missing, build it locally with `npm run dist` (see below).
+
 ## Features
 
 - **Spotify support:** Track, album and playlist links. No account or API key required.
